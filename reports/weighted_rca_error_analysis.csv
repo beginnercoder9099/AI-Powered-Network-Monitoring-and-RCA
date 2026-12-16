@@ -1,0 +1,22 @@
+root_cause,predicted_root_cause_v2,count
+High Latency,Healthy,283
+Gateway Failure,Network Congestion,221
+Network Congestion,High Latency,189
+Packet Loss,Network Congestion,125
+Gateway Failure,Packet Loss,113
+High Latency,Packet Loss,88
+DNS Failure,Healthy,88
+High Latency,Network Congestion,84
+Network Congestion,Packet Loss,76
+Packet Loss,High Latency,67
+Gateway Failure,DNS Failure,56
+Network Congestion,Healthy,54
+Gateway Failure,High Latency,48
+Packet Loss,Healthy,29
+Network Congestion,Gateway Failure,26
+High Latency,Gateway Failure,20
+Packet Loss,Gateway Failure,19
+Healthy,Gateway Failure,11
+Gateway Failure,Healthy,2
+DNS Failure,Gateway Failure,2
+DNS Failure,Network Congestion,1

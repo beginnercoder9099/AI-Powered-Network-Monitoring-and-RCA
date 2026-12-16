@@ -1,0 +1,7 @@
+predicted_root_cause,incident_count
+Healthy,1814
+Packet Loss,1255
+DNS Failure,902
+Gateway Failure,864
+High Latency,778
+Network Congestion,387

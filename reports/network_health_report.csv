@@ -1,0 +1,8 @@
+Metric,Score,timestamp,overall_health_score,network_status
+Gateway Latency,100,2026-11-18 16:13:59.276001,100.0,Healthy
+External Latency,100,2026-11-18 16:13:59.276001,100.0,Healthy
+Gateway Packet Loss,100,2026-11-18 16:13:59.276001,100.0,Healthy
+External Packet Loss,100,2026-11-18 16:13:59.276001,100.0,Healthy
+Gateway Jitter,100,2026-11-18 16:13:59.276001,100.0,Healthy
+External Jitter,100,2026-11-18 16:13:59.276001,100.0,Healthy
+DNS Response,100,2026-11-18 16:13:59.276001,100.0,Healthy
